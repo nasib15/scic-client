@@ -58,7 +58,7 @@
     "ip-address": "^10.7.6",
     "libnpmversion": "^9.0.0",
     "make-fetch-happen": "^16.0.1",
-    "minimatch": "^11.0.9",
+    "minimatch": "^11.0.10",
     "node-gyp": "^13.1.0",
     "npm-profile": "^13.0.1",
     "npm-registry-fetch": "^20.0.1",
